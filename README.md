@@ -16,7 +16,7 @@ Asel Nurzhankyzy — 2nd-year CS student @ Astana IT University & Tomorrow Schoo
 Backend developer, growing into AI engineering
 
 $ stack
-Go | Python | Java | SQL (PostgreSQL) | OpenCV
+Go | Python 
 
 $ currently_learning
 FastAPI, building toward AI-powered backend products
